@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Budaya Ambon - Maluku Manise</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fas fa-ship"></i> <h1>Maluku Manise</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#budaya">Dapur Budaya</a></li>
+                <li><a href="#sejarah">Jejak Rempah</a></li>
+                <li><a href="#kuliner">Rasa Nusantara</a></li>
+                <li><a href="#komunitas">Edukasi & Komunitas</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="beranda" class="hero">
+            <div class="hero-content">
+                <h2>Selamat Datang di Ambon, Tanah Para Raja</h2>
+                <p>Jelajahi Pela Gandong, Tarian Cakalele, dan Wangi Rempah Maluku.</p>
+                <div class="carousel-nav">
+                    <button class="carousel-btn" data-slide="0">Pela</button>
+                    <button class="carousel-btn" data-slide="1">Tifa</button>
+                    <button class="carousel-btn" data-slide="2">Benteng</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="budaya" class="content-section">
+            <h3>Dapur Budaya: Inti Seni & Adat</h3>
+            <div class="tab-container">
+                <div class="tab-header">
+                    <button class="tab-button active" data-tab="tari">Seni Pertunjukan</button>
+                    <button class="tab-button" data-tab="adat">Adat Istiadat</button>
+                    <button class="tab-button" data-tab="kerajinan">Kerajinan Tangan</button>
+                </div>
+                
+                <div id="tari" class="tab-content active">
+                    <div class="card-grid">
+                        <div class="card feature-card" data-feature="cakalele">
+                            <h4>Cakalele</h4>
+                            <p>Tarian perang khas Maluku yang menampilkan keberanian.</p>
+                            <span class="read-more">Lihat Detail <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                        <div class="card feature-card" data-feature="katreji">
+                            <h4>Katreji</h4>
+                            <p>Perpaduan tarian Eropa dan lokal dengan alunan musik yang meriah.</p>
+                            <span class="read-more">Lihat Detail <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                        <div class="card feature-card" data-feature="lenso">
+                            <h4>Lenso</h4>
+                            <p>Tarian pergaulan yang melambangkan kebersamaan dan persahabatan.</p>
+                            <span class="read-more">Lihat Detail <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <button class="btn-primary js-video-modal-open">Tonton Cuplikan Tari</button>
+                </div>
+                
+                <div id="adat" class="tab-content">
+                    <div class="card-grid">
+                        <div class="card feature-card" data-feature="pela-gandong">
+                            <h4>Pela Gandong</h4>
+                            <p>Ikatan persaudaraan tradisional antar negeri/desa di Maluku.</p>
+                            <span class="read-more">Lihat Detail <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                        <div class="card feature-card" data-feature="cuci-negeri">
+                            <h4>Cuci Negeri</h4>
+                            <p>Upacara pembersihan negeri/desa yang dilakukan secara tahunan atau berkala.</p>
+                            <span class="read-more">Lihat Detail <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="kerajinan" class="tab-content">
+                    <div class="card-grid">
+                        <div class="card feature-card" data-feature="ukiran-tifa">
+                            <h4>Ukiran Tifa</h4>
+                            <p>Seni ukir pada alat musik tradisional Tifa dengan motif khas.</p>
+                            <span class="read-more">Lihat Detail <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sejarah" class="content-section grey-bg">
+            <h3>Jejak Rempah: Linimasa Bersejarah</h3>
+            <div id="timeline-container">
+                <div class="timeline-item feature-card" data-feature="portugis-1512">
+                    <h4>1512 - Kedatangan Portugis</h4>
+                    <p>Awal perdagangan rempah, fokus pada cengkeh dan pala.</p>
+                    <span class="read-more">Pelajari Lebih Lanjut</span>
+                </div>
+                <div class="timeline-item feature-card" data-feature="voc-1605">
+                    <h4>1605 - Pengambilalihan VOC</h4>
+                    <p>Ambon menjadi pusat administrasi VOC dan awal monopoli rempah.</p>
+                    <span class="read-more">Pelajari Lebih Lanjut</span>
+                </div>
+                <div class="timeline-item feature-card" data-feature="pattimura-1817">
+                    <h4>1817 - Perjuangan Pattimura</h4>
+                    <p>Puncak perlawanan rakyat Maluku terhadap penjajah yang dipimpin Kapitan Pattimura.</p>
+                    <span class="read-more">Pelajari Lebih Lanjut</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="kuliner" class="content-section">
+            <h3>Rasa Nusantara: Dapur Sagu dan Rempah</h3>
+            <div class="resep-card-container">
+                <div class="resep-card feature-card" data-feature="ikan-kuah-kuning">
+                    <h4>Ikan Kuah Kuning</h4>
+                    <p>Resep utama dengan kunyit, jahe, dan asam jawa. Segar dan kaya rempah.</p>
+                    <span class="read-more">Lihat Resep & Detail</span>
+                </div>
+                <div class="resep-card feature-card" data-feature="papeda">
+                    <h4>Papeda (Makanan Pokok)</h4>
+                    <p>Makanan pokok sagu yang kenyal, dimakan dengan cara diseruput.</p>
+                    <span class="read-more">Lihat Resep & Detail</span>
+                </div>
+                <div class="resep-card feature-card" data-feature="bubur-sagu">
+                    <h4>Bubur Sagu (Sinole)</h4>
+                    <p>Jajanan manis yang wajib dicoba, menggunakan gula aren dan kelapa.</p>
+                    <span class="read-more">Lihat Resep & Detail</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="komunitas" class="content-section dark-bg">
+            <h3>Edukasi Bahasa & Kontribusi Komunitas</h3>
+            <div class="komunitas-grid">
+                <div class="module">
+                    <h4><i class="fas fa-book-open"></i> Belajar Bahasa Ambon</h4>
+                    <p>Kuis interaktif level dasar: "Katong Pung Bahasa" (Bahasa Kita).</p>
+                    <button class="btn-primary js-bahasa-kuis">Mulai Kuis</button>
+                </div>
+                <div class="module">
+                    <h4><i class="fas fa-users"></i> Forum Pela Gandong</h4>
+                    <p>Berbagi cerita, bertanya, dan berdiskusi tentang adat dan budaya.</p>
+                    <a href="#" class="btn-secondary">Masuk Forum</a>
+                </div>
+                <div class="module">
+                    <h4><i class="fas fa-hand-holding-heart"></i> Kontribusi Arsip</h4>
+                    <p>Bantu kami mendigitalkan dokumen sejarah Maluku. Daftar sebagai Relawan Digital.</p>
+                    <form id="form-relawan">
+                        <input type="email" placeholder="Email Anda" required>
+                        <button type="submit">Daftar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <section id="galeri" class="content-section">
+            <h3>Galeri Visual Ambon Manise</h3>
+            <div class="galeri-grid">
+                <div class="galeri-item placeholder-1"></div>
+                <div class="galeri-item placeholder-2"></div>
+                <div class="galeri-item placeholder-3"></div>
+            </div>
+             <a href="#" class="btn-primary">Kunjungi Pusat Unduhan Wallpaper</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Hubungi Kami | Kebijakan Privasi | <i class="fas fa-globe"></i> Pesona Budaya Ambon &copy; 2025</p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
